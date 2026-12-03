@@ -45,6 +45,7 @@ youssef@github:~$ neofetch
 
 | project | what it does | under the hood |
 | :-- | :-- | :-- |
+| **[ROVERLYNX](https://github.com/ymhamdi/ROVERLYNX)** | Two-wheel rover that drives itself: when something blocks the way it backs up, *looks* both ways with its sonar head and turns toward the open side | Arduino Uno · C++ state machine, no `delay()` · HC-SR04 on a servo · L298N |
 | **[SYMPACT](https://github.com/ymhamdi/IASSympact-)** | Edge-AI nodes that *hear* compressed-air leaks in a factory, triangulate them and price the loss in $/hour | ESP32 · VAE anomaly detection · PINN cost model · MQTT |
 | **[OOS-RL](https://github.com/ymhamdi/oos-rl-sustainability)** | When debris threatens a satellite, an RL dispatcher picks the most fuel-efficient servicing spacecraft to intervene | Set-Transformer · CEM-RL · TD critic · Streamlit 3D |
 | **[ALVE-XXX](https://github.com/ymhamdi/ICRA)** | 6-axis robot-arm digital twin that sees a target, solves the kinematics and picks it up | PyBullet · OpenCV · inverse kinematics |
