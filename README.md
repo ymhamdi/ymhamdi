@@ -45,10 +45,9 @@ youssef@github:~$ neofetch
 
 | project | what it does | under the hood |
 | :-- | :-- | :-- |
-| **[ROVERLYNX](https://github.com/ymhamdi/ROVERLYNX)** | Two-wheel rover that drives itself: when something blocks the way it backs up, *looks* both ways with its sonar head and turns toward the open side | Arduino Uno · C++ state machine, no `delay()` · HC-SR04 on a servo · L298N |
+| **[ARGONAUTS](https://github.com/ymhamdi/Argonauts_Makeathon_CETIME_Africa2026)** | Pipes one factory's waste heat to another as cold, lets an MPC plan when to heat and chill, and *signs* every energy reading so neither side can fake the bill | STM32 + ESP32 · Kalman + MILP MPC · Ed25519 · NATS · Hedera |
+| **[SAQROPS_198](https://github.com/ymhamdi/SAQROPS_198)** | PNR, a decision aid for firefighters in a burning plant: predicts when a room will flash over and checks whether the crew still has the air to get *out* | XGBoost · A* routing · React + TypeScript · ESP32 / STM32 |
 | **[SYMPACT](https://github.com/ymhamdi/IASSympact-)** | Edge-AI nodes that *hear* compressed-air leaks in a factory, triangulate them and price the loss in $/hour | ESP32 · VAE anomaly detection · PINN cost model · MQTT |
-| **[OOS-RL](https://github.com/ymhamdi/oos-rl-sustainability)** | When debris threatens a satellite, an RL dispatcher picks the most fuel-efficient servicing spacecraft to intervene | Set-Transformer · CEM-RL · TD critic · Streamlit 3D |
-| **[ALVE-XXX](https://github.com/ymhamdi/ICRA)** | 6-axis robot-arm digital twin that sees a target, solves the kinematics and picks it up | PyBullet · OpenCV · inverse kinematics |
 
 ```text
 youssef@github:~$ ps aux | grep building
