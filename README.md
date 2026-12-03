@@ -47,7 +47,7 @@ youssef@github:~$ neofetch
 | :-- | :-- | :-- |
 | **[ARGONAUTS](https://github.com/ymhamdi/Argonauts_Makeathon_CETIME_Africa2026)**<br><sub>🥇 1st · CETIME Makeathon Africa 2026</sub> | Pipes one factory's waste heat to another as cold, lets an MPC plan when to heat and chill, and *signs* every energy reading so neither side can fake the bill | STM32 + ESP32 · Kalman + MILP MPC · Ed25519 · NATS · Hedera |
 | **[SAQROPS_198](https://github.com/ymhamdi/SAQROPS_198)**<br><sub>🥈 2nd · Aero-Entrepreneur, Tunisian Aeroday 2026</sub> | PNR, a decision aid for firefighters in a burning plant: predicts when a room will flash over and checks whether the crew still has the air to get *out* | XGBoost · A* routing · React + TypeScript · ESP32 / STM32 |
-| **[SYMPACT](https://github.com/ymhamdi/IASSympact-)** | Edge-AI nodes that *hear* compressed-air leaks in a factory, triangulate them and price the loss in $/hour | ESP32 · VAE anomaly detection · PINN cost model · MQTT |
+| **[SYMPACT](https://github.com/ymhamdi/IASSympact-)**<br><sub>🥉 3rd · IAS R8 Bootcamp 2025</sub> | Edge-AI nodes that *hear* compressed-air leaks in a factory, triangulate them and price the loss in $/hour | ESP32 · VAE anomaly detection · PINN cost model · MQTT |
 
 ```text
 youssef@github:~$ ps aux | grep building
